@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест по основам веб-программирования</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="test-container">
+    <h1>Основы веб-программирования</h1>
+    <div class="form-wrapper">
+        <form id="webTestForm">
+            <div class="questions-grid">
+
+                <div class="question-card">
+                    <div class="question-text">
+                        <span class="question-number">1</span> HTML-гиперссылка
+                    </div>
+                    <label>Какой HTML-тег используется для создания гиперссылки? <br>
+                        <small>(введите только имя тега, без угловых скобок)</small>
+                    </label>
+                    <input type="text" name="q1" class="input-field" placeholder="Например: a" autocomplete="off">
+                </div>
+
+                <div class="question-card">
+                    <div class="question-text">
+                        <span class="question-number">2</span> Язык стилей
+                    </div>
+                    <div>Какой язык используется для создания стилей веб-страниц?</div>
+                    <div class="radio-group">
+                        <label><input type="radio" name="q2" value="html"> HTML</label>
+                        <label><input type="radio" name="q2" value="css"> CSS</label>
+                        <label><input type="radio" name="q2" value="js"> JavaScript</label>
+                        <label><input type="radio" name="q2" value="php"> PHP</label>
+                    </div>
+                </div>
+
+
+                <div class="question-card">
+                    <div class="question-text">
+                        <span class="question-number">3</span> Серверные языки
+                    </div>
+                    <div>Какие из перечисленных языков обычно используются для серверного веб-программирования?<br>
+                        <small>(выберите все верные)</small>
+                    </div>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="q3" value="php"> PHP</label>
+                        <label><input type="checkbox" name="q3" value="python"> Python</label>
+                        <label><input type="checkbox" name="q3" value="ruby"> Ruby</label>
+                        <label><input type="checkbox" name="q3" value="javascript"> JavaScript (Node.js)</label>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <div class="question-text">
+                        <span class="question-number">4</span> HTTP-метод формы
+                    </div>
+                    <label>Какой метод HTTP обычно используется для отправки данных формы на сервер?</label>
+                    <select name="q4" class="select-field">
+                        <option value="GET">GET</option>
+                        <option value="POST">POST</option>
+                        <option value="PUT">PUT</option>
+                        <option value="DELETE">DELETE</option>
+                    </select>
+                </div>
+
+
+                <div class="question-card">
+                    <div class="question-text">
+                        <span class="question-number">5</span> Атрибут изображения
+                    </div>
+                    <label>Какой атрибут тега &lt;img&gt; указывает путь к изображению?<br>
+                        <small>(введите название атрибута)</small>
+                    </label>
+                    <textarea name="q5" rows="2" class="input-field" placeholder="Например: src"></textarea>
+                </div>
+
+                <div class="question-card">
+                    <div class="question-text">
+                        <span class="question-number">6</span> CSS цвет текста
+                    </div>
+                    <label>Назовите CSS-свойство, которое задаёт цвет текста элемента.<br>
+                        <small>(английское название)</small>
+                    </label>
+                    <input type="text" name="q6" class="input-field" placeholder="Например: color" autocomplete="off">
+                </div>
+            </div>
+
+            <button type="button" id="actionBtn" class="action-btn">ПРОВЕРИТЬ ТЕСТ</button>
+        </form>
+
+        <div id="resultBlock" class="result-area" style="display: none;">
+
+        </div>
+        <footer>Тест по основам веб-программирования - 6 вопросов</footer>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

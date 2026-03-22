@@ -1,0 +1,231 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.test-container {
+    max-width: 1400px;
+    width: 100%;
+    background: white;
+    border-radius: 28px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+h1 {
+    background: #2c3e66;
+    color: white;
+    margin: 0;
+    padding: 25px 30px;
+    font-size: 1.9rem;
+    text-align: center;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.form-wrapper {
+    padding: 30px;
+}
+
+/* Двухколоночная сетка */
+.questions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    margin-bottom: 35px;
+}
+
+/* Стили карточки вопроса */
+.question-card {
+    background: #fefefe;
+    border-radius: 20px;
+    padding: 20px 24px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e0e7f0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.question-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+    border-color: #bdd4ff;
+}
+
+.question-text {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #1e2a3e;
+    margin-bottom: 18px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e9eef3;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.question-number {
+    background: #2c3e66;
+    color: white;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.input-field, .select-field, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 8px;
+    border: 1px solid #ccd7e6;
+    border-radius: 14px;
+    font-size: 1rem;
+    transition: 0.2s;
+    background: #fff;
+}
+
+.input-field:focus, .select-field:focus, textarea:focus {
+    outline: none;
+    border-color: #2c3e66;
+    box-shadow: 0 0 0 3px rgba(44, 62, 102, 0.2);
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 12px;
+}
+
+.radio-group label, .checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #f8fafc;
+    padding: 8px 16px;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: background 0.2s;
+    border: 1px solid #e2e8f0;
+}
+
+.radio-group label:hover, .checkbox-group label:hover {
+    background: #eef2ff;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #2c3e66;
+    margin: 0;
+}
+
+.action-btn {
+    background: #2c3e66;
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.2s;
+    display: block;
+    margin: 10px auto 20px auto;
+    width: 260px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+.action-btn:hover {
+    background: #1f2c48;
+    transform: scale(1.02);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.result-area {
+    background: #f1f5f9;
+    border-radius: 24px;
+    padding: 20px 28px;
+    margin-top: 20px;
+    border-left: 6px solid #2c3e66;
+}
+
+.result-stats {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #0f172a;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.wrong-answers {
+    background: white;
+    border-radius: 20px;
+    padding: 15px 20px;
+}
+
+.wrong-answers h3 {
+    margin-top: 0;
+    color: #b91c1c;
+    font-weight: 600;
+}
+
+.wrong-item {
+    background: #fff5f5;
+    margin-bottom: 12px;
+    padding: 12px 16px;
+    border-radius: 16px;
+    border-left: 4px solid #e53e3e;
+    font-size: 0.95rem;
+}
+
+.correct-count {
+    background: #2c6e3e20;
+    display: inline-block;
+    padding: 5px 18px;
+    border-radius: 40px;
+    font-weight: bold;
+}
+
+hr {
+    margin: 20px 0;
+    border: 0;
+    height: 1px;
+    background: #cbd5e1;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.8rem;
+    padding: 15px;
+    color: #5b6e8c;
+    background: #f8fafc;
+}
+
+@media (max-width: 800px) {
+    .questions-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .form-wrapper {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 1.5rem;
+        padding: 20px;
+    }
+}
